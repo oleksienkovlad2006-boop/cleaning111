@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>*company name* — Professional Cleaning in GTA</title>
+  <meta name="description" content="*company name* — Floors, washrooms, kitchen & front-of-store cleaning for Toronto & GTA. Get a free quote." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="brand">
+        <!-- Replace with <img src="logo.png" alt="..."> if you have a logo -->
+        <h1>*company name*</h1>
+        <p class="tagline">*slogan*</p>
+      </div>
+      <div class="contact-quick">
+        <a href="tel:*phone*" class="phone">📞 *phone*</a>
+        <a href="mailto:*email*" class="email">✉️ *email*</a>
+        <a class="btn" href="#contact">Get a free quote</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h2>Reliable commercial & residential cleaning in Toronto & GTA</h2>
+        <p>Fast, professional teams — flexible scheduling, quality guarantee.</p>
+        <a class="btn large" href="#contact">Book now / Get a quote</a>
+      </div>
+    </section>
+
+    <section id="services" class="container services">
+      <h3>Services</h3>
+      <div class="grid">
+        <article class="card">
+          <h4>Floors & Surfaces</h4>
+          <p>Sweep + mop (front & back), degrease & sanitize kitchen floors, wipe counters, prep tables, display cases.</p>
+        </article>
+
+        <article class="card">
+          <h4>Washrooms</h4>
+          <p>Clean & disinfect toilets, sinks, mirrors. Restock toilet paper & soap (if client supplies). Mop & sanitize floors.</p>
+        </article>
+
+        <article class="card">
+          <h4>Garbage & Recycling</h4>
+          <p>Empty bins, replace bags (if provided), take trash to outdoor disposal area.</p>
+        </article>
+
+        <article class="card">
+          <h4>Kitchen / Back Area</h4>
+          <p>Wipe exterior of ovens, fridges, fryers, mixers. Degrease stoves & hoods (light), sanitize sinks & splash zones, clean cutting boards.</p>
+        </article>
+
+        <article class="card">
+          <h4>Front of Store</h4>
+          <p>Wipe tables, chairs & shelves; dust ledges & displays; remove smudges from windows & glass doors.</p>
+        </article>
+
+        <article class="card">
+          <h4>Add-on Services (extra)</h4>
+          <p>Deep cleaning, fridge/freezer sanitizing, deep window cleaning (in/out), power washing (if needed).</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="why container">
+      <h3>Why choose *company name*?</h3>
+      <ul>
+        <li>*unique advantages* (e.g., insured, bonded, licensed teams)</li>
+        <li>Flexible scheduling — day, evening, weekends</li>
+        <li>Commercial experience: restaurants, offices, retail</li>
+        <li>Quality guarantee — we re-clean if you aren't satisfied</li>
+      </ul>
+    </section>
+
+    <section id="areas" class="container areas">
+      <h3>Service Areas</h3>
+      <p>We serve: *service areas* (example: Toronto, Mississauga, Brampton, Vaughan, Richmond Hill, Markham). — Confirm and edit.</p>
+    </section>
+
+    <section id="reviews" class="container reviews">
+      <h3>Customer Reviews</h3>
+      <blockquote>"Excellent service — fast and thorough." — <strong>Client Name</strong></blockquote>
+      <p class="muted">(Add real reviews later — they improve trust and SEO.)</p>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h3>Contact & Quote</h3>
+      <div class="contact-grid">
+        <div>
+          <p><strong>Phone:</strong> <a href="tel:*phone*">*phone*</a></p>
+          <p><strong>Email:</strong> <a href="mailto:*email*">*email*</a></p>
+          <p><strong>Service area:</strong> *service areas*</p>
+          <p><strong>Address / Office:</strong> *address* (if you have one)</p>
+          <p><strong>Languages:</strong> *languages*</p>
+        </div>
+
+        <form id="leadForm" class="lead-form" onsubmit="return sendLead(event)">
+          <label>
+            Your name
+            <input type="text" name="name" id="name" placeholder="John Smith" required>
+          </label>
+
+          <label>
+            Phone or Email
+            <input type="text" name="contact" id="contactField" placeholder="+1 647 555 0000 or email" required>
+          </label>
+
+          <label>
+            Service needed (short)
+            <input type="text" name="service" id="serviceField" placeholder="Office cleaning, deep clean, etc.">
+          </label>
+
+          <label>
+            Message / details
+            <textarea name="message" id="message" rows="4" placeholder="Preferred date, notes..."></textarea>
+          </label>
+
+          <button class="btn" type="submit">Request quote</button>
+          <p id="formMessage" class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="map container">
+      <h3>Find us</h3>
+      <p>Map placeholder — after you have an office/address, replace the iframe src with your Google Maps embed.</p>
+      <div class="map-box">
+        <!-- Replace the src with your Google Maps embed code when ready -->
+        <iframe
+          src=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Company location (replace with real embed)"
+          ></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>*company name*</strong>
+        <p>Serving Toronto & GTA</p>
+      </div>
+      <div>
+        <p>© <span id="year"></span> *company name* — All rights reserved</p>
+      </div>
+      <div>
+        <a href="mailto:*email*">*email*</a> · <a href="tel:*phone*">*phone*</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

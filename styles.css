@@ -1,0 +1,56 @@
+:root{
+  --accent:#27ae60;
+  --dark:#2c3e50;
+  --muted:#666;
+  --max-width:1100px;
+  --radius:8px;
+  --bg:#fafafa;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, Arial, sans-serif;background:var(--bg);color:#222}
+.container{max-width:var(--max-width);margin:0 auto;padding:20px}
+
+/* Header */
+.site-header{background:var(--dark);color:#fff}
+.header-content{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand h1{margin:0;font-size:1.4rem}
+.tagline{margin:4px 0 0;font-size:0.95rem;color:#dfe9ef}
+.contact-quick a{color:#fff;text-decoration:none;margin-left:12px}
+
+/* Hero */
+.hero{padding:36px 0;background:linear-gradient(90deg, rgba(39,174,96,0.12), rgba(44,62,80,0.04))}
+.hero h2{margin:0 0 10px;font-size:1.6rem}
+.hero p{margin:0 0 16px;color:var(--muted)}
+
+/* Buttons */
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 14px;border-radius:6px;text-decoration:none;border:none;cursor:pointer}
+.btn.large{padding:14px 20px;font-size:1.05rem}
+
+/* Sections */
+.services .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:#fff;padding:16px;border-radius:var(--radius);box-shadow:0 1px 6px rgba(0,0,0,0.06)}
+.why ul{padding-left:18px}
+.muted{color:var(--muted)}
+
+/* Contact grid */
+.contact-grid{display:grid;grid-template-columns:1fr 360px;gap:20px}
+.lead-form{background:#fff;padding:14px;border-radius:8px;box-shadow:0 1px 6px rgba(0,0,0,0.06)}
+.lead-form label{display:block;margin-bottom:10px;font-size:0.9rem}
+.lead-form input, .lead-form textarea{width:100%;padding:8px;border:1px solid #ddd;border-radius:6px}
+.form-message{margin-top:8px;color:var(--muted)}
+
+/* Map */
+.map-box{height:260px;background:#e9eef1;border-radius:8px;overflow:hidden}
+.map-box iframe{width:100%;height:100%;border:0}
+
+/* Footer */
+.site-footer{background:#fff;padding:16px;border-top:1px solid #eee}
+.footer-grid{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+
+/* Responsive */
+@media(max-width:800px){
+  .header-content{flex-direction:column;align-items:flex-start}
+  .contact-grid{grid-template-columns:1fr}
+  .hero h2{font-size:1.2rem}
+}
